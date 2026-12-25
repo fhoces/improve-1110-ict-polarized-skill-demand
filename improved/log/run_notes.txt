@@ -1,0 +1,7 @@
+Notes on the runs, 24 December 2026.
+Run 1: all checks of the regressions, of the match rule and of the tests that must fail passed. Two checks of the optional part failed (Table 1, 28 of 77 cells each).
+Cause: our comparison paired the countries by position. Our rows were in the order of the country codes, the stored files in the order of the country names.
+Run 2: rows paired by name. Nothing in the regressions or in Table 6 changed: the first 26 lines of the checks are the same as in run 1.
+Added in run 2: the percents with the means of Table 1 in all four whole-sample columns. The frozen file lists these means as "for information only". They stay outside the main number.
+Second check, 24 December 2026, by another agent: one check added to code/run_all.R (the mean change of ICT is the 2004 mean less the 1980 mean).
+Reason: with the 1980 level of ICT planted in table6.R all checks passed, because its mean, 0.0179, is close to that of the change, 0.0184. Main number and all other lines the same.

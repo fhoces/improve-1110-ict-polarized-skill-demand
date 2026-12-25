@@ -1,0 +1,12 @@
+choice	what we did	where in the paper or code	does it move the main number
+Weights of the two means in Table 6	wt80, the sector's 1980 share of its country's employment, over the 208 rows of the regressions. Fixed before this build computed them	Not stated for Table 6. Table 3 column 1 (a regression on a constant alone, intercept 10.02) and its note; mnvr_tab5.do; [aw=wt80] in mnvr_taba4.do; note to Table 1	yes: 22.33 percent; without weights 27.85
+File the two means come from	The file of the regressions, with each country's finest sectors (208 rows)	Not stated. With the row Mean of Table 1 panel B (27 industries in every country) the ICT mean is 0.01824 in place of 0.01839	yes: 22.33 against 22.14 with the means of Table 1
+Means of columns 3 and 4	wtt80, over the 65 rows of the regressions, not the 84 traded rows	mnvr_taba4.do, [aw=wtt80]	no (columns 3 and 4 only)
+Column behind "up to a quarter"	Both columns with instruments are checked. Column 6 is the headline	Abstract; Table 6 columns 5 and 6; the text gives "between 22.1 percent and 27.7 percent"	it names the main number
+Factor of the robust error	n/(n-k). For areg k counts the country terms taken out. One form only, none searched for	default of reg, areg and ivreg with the option rob	no (error only)
+Constant of areg	The one through the overall weighted means, with its error from the variables less their country means plus the overall mean	areg in mnvr_taba4.do	no
+Omitted country	Austria, the first in the alphabet	xi i.country in mnvr_taba4.do	no (constant and country terms only)
+Order of rows before the lag	Country, sector, year. The program stops if the row 8 back is not 1980 of the same sector	[_n-8] in mnvr_taba4.do, after a merge that needs sorted files	no: the 208 values equal the authors' saved file
+Single precision	The instrument is rounded to single precision, as gen stores it. All else is in double precision	gen in mnvr_taba4.do	no
+Blank values	A row with a blank in any variable of a command leaves that regression. Only R&D has blanks	default of the commands	no (columns 3 and 4 only: 65 rows)
+R squared of column 5	Negative in our run (-0.019). The stored file leaves it blank	mnvr_taba4.txt	no

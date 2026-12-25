@@ -1,0 +1,49 @@
+Frozen before any regression or mean was computed in this build. Clock: Thu Dec 24 22:51:47 PST 2026
+Study 1110, Michaels, Natraj and Van Reenen. Builder: claude-opus-5-6.
+
+MAIN NUMBER
+Table 6 of the working paper (June 2010, PDF page 35), share of the growth of the high-skilled wage bill share that ICT accounts for, with instruments:
+column 6, full controls, 22.14 percent: the headline. Column 5, no controls, 27.72 percent. Both must match.
+In the package this is Appendix Table A4 (do-file mnvr_taba4.do).
+
+MATCH RULE (word for word from the plan)
+"the coefficients round to the stored file, and the percents of columns 5 and 6 lie within 4 percent of the print. The rounded means of the table alone would give 27.4 and 21.8, so the means must come from the data, not from the print."
+Read as: every ICT coefficient of the six regressions rounds to the two decimals of results/mnvr_taba4.txt; "within 4 percent" is relative to the printed percent
+(column 5: 26.61 to 28.83; column 6: 21.25 to 23.03).
+
+STOP (word for word from the plan)
+"The means do not round to 10.02 and 0.018 with the frozen weights: show the result under both weightings and stop for a decision."
+
+WEIGHTS OF THE TWO MEANS, FROZEN
+Columns 1, 2, 5 and 6: variable wt80 (the sector's 1980 share of its country's employment), over the 208 rows with year 2004 and sample 1 of
+mnvr_fully_disaggregated_tables_dataset.dta. These are the rows and weights of the regressions whose coefficients are multiplied. No further weight for countries.
+Support:
+ 1. Table 3 of the working paper, column 1: the change of the college share regressed on a constant alone, all industries, 208 rows. Its intercept is a weighted mean and is
+    printed as 10.02, the number in Table 6. The note under Table 3 says columns 1 to 4 are weighted by each industry's 1980 share of each country's employment.
+ 2. The code of that regression: mnvr_tab5.do, [one command quoted from the authors' code, left out of this public copy: a regression on a constant alone, same rows, weight wt80].
+ 3. mnvr_taba4.do weights every whole-sample regression of the table with [aw=wt80].
+ 4. Note under Table 1: "means weighted by 1980 share of each country's employment"; the code of it, mnvr_tab3_tab4.do, uses collapse (mean) ... [aw=wt80].
+Not stated anywhere: the weights of the ICT mean in Table 6 itself.
+Columns 3 and 4: wtt80 (share within traded sectors) over the 65 rows of the regressions, for the college share, ICT and R&D. Support: mnvr_taba4.do, [aw=wtt80].
+Second weighting, shown beside the frozen one and never put in its place: no weights, same rows.
+For information only: the plain mean of the 11 country means of Table 1, panel B (results/mnvr_tab3_panel_b.dta).
+
+TESTS THAT MUST FAIL THE MATCH RULE
+1. Least squares in place of instruments (columns 1 and 2 put in the place of 5 and 6).
+2. Column 6 and column 5 without weights in the regression.
+3. Column 6 without the country dummies.
+4. The instrument taken from the same year (2004) and not from 24 years before.
+
+CHOICES THE CODE LEAVES OPEN (they depend on Stata, not on the text of the do-file)
+a. Robust errors: factor n/(n-k) for reg and for the old ivreg command; for areg k counts the absorbed country terms too. No factor is searched for.
+b. Constant of areg: Stata reports the one that goes through the weighted means. Its error comes from the regression on demeaned variables with the overall mean added back.
+c. Omitted country of xi: the first in the alphabet, AUT.
+d. Rows: sorted by country, ind, year before the lag of 8 rows; a test that the row 8 back is the same sector and is 1980.
+e. gen stores in single precision unless told otherwise. The instrument is compared with the file the authors saved mid-chain (mnvr_taba4_intermediate.dta).
+f. Missing values: a row with a blank in any variable of the command leaves that regression (only R&D has blanks: 65 rows remain).
+
+ALREADY SEEN OF THE RESULT
+The printed Tables 1, 3, 4 and 6 and the stored result files mnvr_taba4.txt and mnvr_taba4firststage.txt.
+The two means as well: the earlier reading of this study in the census (1 December 2026) computed them with wt80 on the 208 rows, 10.0181 and 0.01839, which with the stored
+coefficients give 27.96 and 22.33 percent. The plan was written after that reading. So the weights are not blind to the result. They rest on the four supports above.
+Of the data files: variable names, shapes, counts of blanks, the counts of rows by country, and that wt80 sums to 1 in each country.

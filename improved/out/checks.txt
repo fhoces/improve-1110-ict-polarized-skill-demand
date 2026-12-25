@@ -1,0 +1,34 @@
+PASS  instrument beside the file the authors saved mid-chain: 208 of 208 values identical, largest gap 0
+PASS  wt80 is the sector's share of its country's 1980 employment: largest gap 1.1e-08 over 208 sectors
+PASS  six regressions against mnvr_taba4.txt: 30 of 30 numbers of kind 'coefficient' have the stored digits
+PASS  six regressions against mnvr_taba4.txt: 30 of 30 numbers of kind 'error' have the stored digits
+PASS  six regressions against mnvr_taba4.txt: 6 of 6 numbers of kind 'Observations' have the stored digits
+PASS  six regressions against mnvr_taba4.txt: 5 of 5 numbers of kind 'R-squared' have the stored digits
+PASS  six regressions against mnvr_taba4.txt: 0 coefficients of ours without a partner in the stored file (0 expected)
+PASS  column 5: R squared left blank in the stored file; ours is negative, -0.019, which Stata does not print
+PASS  first stages against mnvr_taba4firststage.txt: 16 of 16 numbers of kind 'coefficient' have the stored digits
+PASS  first stages against mnvr_taba4firststage.txt: 16 of 16 numbers of kind 'error' have the stored digits
+PASS  first stages against mnvr_taba4firststage.txt: 2 of 2 numbers of kind 'Observations' have the stored digits
+PASS  first stages against mnvr_taba4firststage.txt: 2 of 2 numbers of kind 'R-squared' have the stored digits
+PASS  first stages against mnvr_taba4firststage.txt: 0 coefficients of ours without a partner in the stored file (0 expected)
+PASS  means with the frozen weights: 10.0181 against 10.02, and 0.01839 against 0.018
+PASS  mean change of ICT is the 2004 mean less the 1980 mean: 0.01839 against 0.03626 less 0.01787
+PASS  mean change of the college share as the regression on a constant alone: 10.0181 against 10.02 in mnvr_tab5_labhs.txt
+PASS  MAIN NUMBER, Table 6 column 6 (six ICT coefficients at the stored digits, percent within 4 percent of the print): 22.33 against 22.14, gap 0.85 percent; coefficient 121.63 against 121.63
+PASS  SECOND NUMBER, Table 6 column 5 (six ICT coefficients at the stored digits, percent within 4 percent of the print): 27.96 against 27.72, gap 0.86 percent; coefficient 152.30 against 152.30
+NOTE  column 6 without weights in the two means (second weighting, not used): means 10.5246 and 0.02410, percent 27.85 against 22.14
+NOTE  column 5 without weights in the two means (second weighting, not used): means 10.5246 and 0.02410, percent 34.87 against 27.72
+PASS  must fail, and fails the match rule: least squares in place of instruments, column 5: coefficient 72.29 against 152.30, percent 13.27 against 27.72
+PASS  must fail, and fails the match rule: least squares in place of instruments, column 6: coefficient 46.92 against 121.63, percent 8.61 against 22.14
+PASS  must fail, and fails the match rule: no weights in the regression, column 5: coefficient 140.00 against 152.30, percent 25.70 against 27.72
+PASS  must fail, and fails the match rule: no weights in the regression, column 6: coefficient 115.61 against 121.63, percent 21.22 against 22.14
+PASS  must fail, and fails the match rule: no country dummies, column 6: coefficient 115.63 against 121.63, percent 21.23 against 22.14
+PASS  must fail, and fails the match rule: instrument of 2004 in place of 1980, column 5: coefficient 162.04 against 152.30, percent 29.75 against 27.72
+PASS  must fail, and fails the match rule: instrument of 2004 in place of 1980, column 6: coefficient 103.85 against 121.63, percent 19.07 against 22.14
+NOTE  Table 6 columns 1, 2, 5, 6, printed digits: 13 of 20 cells the same; not the same: (1) ict_product 1.33 against 1.32; (1) ict_percent 13.27 against 13.16; (2) ict_percent 8.61 against 8.50; (5) ict_product 2.80 against 2.78; (5) ict_percent 27.96 against 27.72; (6) ict_product 2.24 against 2.22; (6) ict_percent 22.33 against 22.14
+NOTE  Table 6 columns 3, 4, printed digits: 16 of 18 cells the same; not the same: (3) ict_percent 15.44 against 15.43; (3) rd_percent 15.91 against 15.90
+PASS  Table 1 panel A (1980 levels by country) against the stored file: 77 of 77 cells agree to five digits, blanks included
+PASS  Table 1 panel B (changes by country) against the stored file: 77 of 77 cells agree to five digits, blanks included
+PASS  Table 2 (by industry) against the stored file: 432 of 432 cells agree to five digits, blanks included
+NOTE  means of the row Mean of Table 1 panel B, for information: 10.0181 and 0.01824. With them the percents of columns 1, 2, 5, 6 are 13.16, 8.54, 27.72, 22.14 against 13.16, 8.50, 27.72, 22.14 printed
+0 checks failed

@@ -1,0 +1,31 @@
+table	variable	cells	agree
+Table 1 panel A (1980 levels by country)	lag24_labhs	11	11
+Table 1 panel A (1980 levels by country)	lag24_labms	11	11
+Table 1 panel A (1980 levels by country)	lag24_labls	11	11
+Table 1 panel A (1980 levels by country)	lag24_ln_va	11	11
+Table 1 panel A (1980 levels by country)	lag24_tcapit_over_va	11	11
+Table 1 panel A (1980 levels by country)	lag24_tcapnit_over_va	11	11
+Table 1 panel A (1980 levels by country)	lag24_trade_world_over_va	11	11
+Table 1 panel B (changes by country)	diff24_labhs	11	11
+Table 1 panel B (changes by country)	diff24_labms	11	11
+Table 1 panel B (changes by country)	diff24_labls	11	11
+Table 1 panel B (changes by country)	diff24_ln_va	11	11
+Table 1 panel B (changes by country)	diff24_tcapit_over_va	11	11
+Table 1 panel B (changes by country)	diff24_tcapnit_over_va	11	11
+Table 1 panel B (changes by country)	diff24_trade_world_over_va	11	11
+Table 2 (by industry)	lag24_labhs	27	27
+Table 2 (by industry)	lag24_labms	27	27
+Table 2 (by industry)	lag24_labls	27	27
+Table 2 (by industry)	lag24_ln_va	27	27
+Table 2 (by industry)	lag24_tcapit_over_va	27	27
+Table 2 (by industry)	lag24_tcapnit_over_va	27	27
+Table 2 (by industry)	lag24_trade_world_over_va	27	27
+Table 2 (by industry)	diff24_labhs	27	27
+Table 2 (by industry)	diff24_labms	27	27
+Table 2 (by industry)	diff24_labls	27	27
+Table 2 (by industry)	diff24_ln_va	27	27
+Table 2 (by industry)	diff24_tcapit_over_va	27	27
+Table 2 (by industry)	diff24_tcapnit_over_va	27	27
+Table 2 (by industry)	diff24_trade_world_over_va	27	27
+Table 2 (by industry)	wt80	27	27
+Table 2 (by industry)	wtt80	27	27

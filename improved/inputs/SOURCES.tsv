@@ -1,0 +1,15 @@
+file	from	sha256	used for
+mnvr_anberd99_tables.dta	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder dta)	a40a2482abe621b078b8cb4caecf6cd83b20d12781cf34d3c276a178eafac59a	input of the chain
+mnvr_fully_disaggregated_tables_dataset.dta	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder dta)	242fec0030774498d7d31999ad53df0436e62338f135751be3bf990f0d4a07ed	input of the chain
+mnvr_ict_va_inst.dta	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder dta)	b2c05e14f96b5659183b1888b3b6ea8f0ee82e0de7cadc5b84d25dbeac1656f1	input of the chain
+mnvr_reshaped_variables_country_industry_means.dta	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder dta)	ad1ddf3f3c224c18ae1096db0cbe6d68436418a91b715e0b8a08c77fa7c11963	input of the tables of means (optional part)
+mnvr_tab3_panel_a.dta	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder results)	3a1c36b02d1e875c3681de23c1e70fdf087e440b1a8b42a76186390b7f9a5ccd	target of the checks only
+mnvr_tab3_panel_b.dta	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder results)	6a5f80477eb777ce0fa30b1840eead5eaae149684fee2365a82025639c377451	target of the checks only
+mnvr_tab4.dta	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder results)	ed7ce7bf8a51ed2ef522a3d664878e9bdef49e13c336bdd0d8841f7f1c577d64	target of the checks only
+mnvr_taba4_intermediate.dta	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder dta)	69fa7092782a9c589ad9a1c09e1d5eab212c1f87fe7abb038f25bfc7134d299d	target of the checks only
+mnvr_tab3_tab4.do	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder do)	68b344194d04db533ef90db661e4365b65b344842a8f679e2fc50d7f820eb9c3	read for the translation, not run
+mnvr_tab5.do	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder do)	8b015026b0d5a14bee20797542612a9ac6f3c3debda13548989be5bab00ca2f8	read for the translation, not run
+mnvr_taba4.do	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder do)	194f4c0d230529ca312129cc8efcf4ee03fc3fddc4c36d1f7011e12f0470efcb	read for the translation, not run
+mnvr_tab5_labhs.txt	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder results)	972232cb82c9fc5046d2657c0b2d29b696c75cf088c4c11fd4a3ef9b69cef41c	target of the checks only
+mnvr_taba4.txt	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder results)	aae5744afcf39782faeb1b169e672f52769cc81c6cc4f8c7548d431dc2537eed	target of the checks only
+mnvr_taba4firststage.txt	https://doi.org/10.7910/DVN/25496 (archive mnvr_data_post.7z, folder results)	a1ebe56bad0ef4f70709e18c8073cfffa05ca1368ab0c8ff704ed484013718f8	target of the checks only
