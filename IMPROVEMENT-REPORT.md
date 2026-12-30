@@ -94,3 +94,7 @@ All paths start in the folder `improved/`.
 - `out/checks.txt`: every check with its pair of numbers. `out/table6.tsv`: Table 6 from our run beside the print.
 - `out/regressions_against_stored.tsv`: every coefficient and error beside the authors' result file. `out/means_against_stored.tsv`: the count of cells that agree in the tables of means.
 - `out/choices.tsv`: the choices.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
