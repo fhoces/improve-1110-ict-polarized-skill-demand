@@ -5,8 +5,8 @@
 | Study | Has ICT Polarized Skill Demand? Evidence from Eleven Countries over Twenty-Five Years |
 | Authors | Guy Michaels, Ashwini Natraj and John Van Reenen, 2014 |
 | Version used | Review of Economics and Statistics 96(1), 60-77, https://doi.org/10.1162/rest_a_00366, for the authors' files. The printed numbers come from the working paper of June 2010 (NBER Working Paper 16138, https://www.nber.org/papers/w16138), because the journal's page refused an automatic request |
-| Census score before | 4 of 7: code and data are public, and the code needs Stata, a licensed program |
-| Census score after | 6 of 7: the main result runs again with free software from the authors' processed data; marks "our translation; our code for the last step; the authors' processed data" |
+| Census score before | 3 of 6: code and data are public, and the code needs Stata, a licensed program |
+| Census score after | 5 of 6: the main result runs again with free software from the authors' processed data; marks "our translation; our code for the last step; the authors' processed data" |
 | Date | 24 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 2.93 dollars at API list prices: 1.75 for the searches, the code and its checks and 1.18 for the second check and this repository |
